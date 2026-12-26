@@ -1,0 +1,6 @@
+{
+  "name": "Tanishq Jewellery — Sitapur Showroom",
+  "description": "Demo showroom website for Tanishq Jewellery near NCC Chauraha, Vijaylakshmi Nagar, Sitapur. Browse gold, bridal, and diamond collections, estimate prices, and book a showroom visit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
